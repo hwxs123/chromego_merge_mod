@@ -173,27 +173,33 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: Unknown_hysteria2_141
-  type: hysteria2
+- name: Unknown_hysteria_141
+  type: hysteria
   server: quick.634570.xyz
-  port: 34567
-  password: alvin9999.com
+  port: 34568
+  auth-str: alvin9999.com
   sni: quick.634570.xyz
   skip-cert-verify: false
-  up: 10 Mbps
-  down: 10 Mbps
+  protocol: udp
+  up: 20 Mbps
+  down: 20 Mbps
+  alpn:
+  - hysteria
+- name: Unknown_tuic_151
+  type: tuic
+  server: quick2.634570.xyz
+  port: 33556
+  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
+  password: alvin9999.com
+  sni: quick2.634570.xyz
   alpn:
   - h3
-  udp: true
-- name: Unknown_hysteria2_151
-  type: hysteria2
-  server: 198.247.124.187
-  port: 23456
-  password: dongtaiwang.com
-  sni: www.bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
+  disable-sni: false
+  reduce-rtt: false
+  udp-relay-mode: native
+  congestion-controller: bbr
+  skip-cert-verify: false
+  ip-version: ipv4
   udp: true
 - name: Unknown_hysteria_161
   type: hysteria
@@ -219,29 +225,33 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: Unknown_hysteria2_181
-  type: hysteria2
+- name: Unknown_hysteria_181
+  type: hysteria
   server: quick.634570.xyz
-  port: 34567
-  password: alvin9999.com
+  port: 34568
+  auth-str: alvin9999.com
   sni: quick.634570.xyz
   skip-cert-verify: false
-  up: 10 Mbps
-  down: 10 Mbps
+  protocol: udp
+  up: 20 Mbps
+  down: 20 Mbps
+  alpn:
+  - hysteria
+- name: Unknown_tuic_191
+  type: tuic
+  server: quick2.634570.xyz
+  port: 33556
+  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
+  password: alvin9999.com
+  sni: quick2.634570.xyz
   alpn:
   - h3
-  udp: true
-- name: Unknown_hysteria2_191
-  type: hysteria2
-  server: 198.247.124.187
-  port: 23456
-  password: dongtaiwang.com
-  up: 10
-  down: 10
-  sni: www.bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
+  disable-sni: false
+  reduce-rtt: false
+  udp-relay-mode: native
+  congestion-controller: bbr
+  skip-cert-verify: false
+  ip-version: ipv4
   udp: true
 - name: Unknown_hysteria_201
   type: hysteria
@@ -397,12 +407,12 @@ proxy-groups:
   - Unknown_hysteria2_111
   - Unknown_hysteria_121
   - Unknown_hysteria_131
-  - Unknown_hysteria2_141
-  - Unknown_hysteria2_151
+  - Unknown_hysteria_141
+  - Unknown_tuic_151
   - Unknown_hysteria_161
   - Unknown_hysteria_171
-  - Unknown_hysteria2_181
-  - Unknown_hysteria2_191
+  - Unknown_hysteria_181
+  - Unknown_tuic_191
   - Unknown_hysteria_201
   - Unknown_hysteria2_211
   - Unknown_hy_0
@@ -433,12 +443,12 @@ proxy-groups:
   - Unknown_hysteria2_111
   - Unknown_hysteria_121
   - Unknown_hysteria_131
-  - Unknown_hysteria2_141
-  - Unknown_hysteria2_151
+  - Unknown_hysteria_141
+  - Unknown_tuic_151
   - Unknown_hysteria_161
   - Unknown_hysteria_171
-  - Unknown_hysteria2_181
-  - Unknown_hysteria2_191
+  - Unknown_hysteria_181
+  - Unknown_tuic_191
   - Unknown_hysteria_201
   - Unknown_hysteria2_211
   - Unknown_hy_0

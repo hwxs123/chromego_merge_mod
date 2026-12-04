@@ -173,18 +173,22 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: Unknown_hysteria_141
-  type: hysteria
-  server: quick.634570.xyz
-  port: 34568
-  auth-str: alvin9999.com
-  sni: quick.634570.xyz
-  skip-cert-verify: false
-  protocol: udp
-  up: 20 Mbps
-  down: 20 Mbps
+- name: Unknown_tuic_141
+  type: tuic
+  server: quick2.634570.xyz
+  port: 33556
+  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
+  password: alvin9999.com
+  sni: quick2.634570.xyz
   alpn:
-  - hysteria
+  - h3
+  disable-sni: false
+  reduce-rtt: false
+  udp-relay-mode: native
+  congestion-controller: bbr
+  skip-cert-verify: false
+  ip-version: ipv4
+  udp: true
 - name: Unknown_tuic_151
   type: tuic
   server: quick2.634570.xyz
@@ -225,18 +229,22 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: Unknown_hysteria_181
-  type: hysteria
-  server: quick.634570.xyz
-  port: 34568
-  auth-str: alvin9999.com
-  sni: quick.634570.xyz
-  skip-cert-verify: false
-  protocol: udp
-  up: 20 Mbps
-  down: 20 Mbps
+- name: Unknown_tuic_181
+  type: tuic
+  server: quick2.634570.xyz
+  port: 33556
+  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
+  password: alvin9999.com
+  sni: quick2.634570.xyz
   alpn:
-  - hysteria
+  - h3
+  disable-sni: false
+  reduce-rtt: false
+  udp-relay-mode: native
+  congestion-controller: bbr
+  skip-cert-verify: false
+  ip-version: ipv4
+  udp: true
 - name: Unknown_tuic_191
   type: tuic
   server: quick2.634570.xyz
@@ -407,11 +415,11 @@ proxy-groups:
   - Unknown_hysteria2_111
   - Unknown_hysteria_121
   - Unknown_hysteria_131
-  - Unknown_hysteria_141
+  - Unknown_tuic_141
   - Unknown_tuic_151
   - Unknown_hysteria_161
   - Unknown_hysteria_171
-  - Unknown_hysteria_181
+  - Unknown_tuic_181
   - Unknown_tuic_191
   - Unknown_hysteria_201
   - Unknown_hysteria2_211
@@ -443,11 +451,11 @@ proxy-groups:
   - Unknown_hysteria2_111
   - Unknown_hysteria_121
   - Unknown_hysteria_131
-  - Unknown_hysteria_141
+  - Unknown_tuic_141
   - Unknown_tuic_151
   - Unknown_hysteria_161
   - Unknown_hysteria_171
-  - Unknown_hysteria_181
+  - Unknown_tuic_181
   - Unknown_tuic_191
   - Unknown_hysteria_201
   - Unknown_hysteria2_211

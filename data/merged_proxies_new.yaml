@@ -27,7 +27,7 @@ dns:
 proxies:
 - name: Unknown_hysteria_01
   type: hysteria
-  server: 62.210.124.132
+  server: 62.210.70.191
   port: 24667
   auth-str: dongtaiwang.com
   sni: bing.com
@@ -89,7 +89,7 @@ proxies:
   udp: true
 - name: Unknown_hysteria_61
   type: hysteria
-  server: 62.210.124.132
+  server: 62.210.70.191
   port: 24667
   auth-str: dongtaiwang.com
   sni: bing.com
@@ -173,38 +173,30 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: Unknown_tuic_141
-  type: tuic
-  server: quick2.634570.xyz
-  port: 33556
-  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-  password: alvin9999.com
-  sni: quick2.634570.xyz
+- name: Unknown_hysteria_141
+  type: hysteria
+  server: 204.202.24.20
+  port: 35678
+  auth-str: dongtaiwang.com
+  up: 100 Mbps
+  down: 100 Mbps
+  sni: www.bing.com
+  skip-cert-verify: true
   alpn:
   - h3
-  disable-sni: false
-  reduce-rtt: false
-  udp-relay-mode: native
-  congestion-controller: bbr
-  skip-cert-verify: false
-  ip-version: ipv4
-  udp: true
-- name: Unknown_tuic_151
-  type: tuic
-  server: quick2.634570.xyz
-  port: 33556
-  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-  password: alvin9999.com
-  sni: quick2.634570.xyz
+  protocol: udp
+- name: Unknown_hysteria_151
+  type: hysteria
+  server: 204.202.24.20
+  port: 35678
+  auth-str: dongtaiwang.com
+  up: 100 Mbps
+  down: 100 Mbps
+  sni: www.bing.com
+  skip-cert-verify: true
   alpn:
   - h3
-  disable-sni: false
-  reduce-rtt: false
-  udp-relay-mode: native
-  congestion-controller: bbr
-  skip-cert-verify: false
-  ip-version: ipv4
-  udp: true
+  protocol: udp
 - name: Unknown_hysteria_161
   type: hysteria
   server: 38.6.222.131
@@ -229,41 +221,33 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: Unknown_tuic_181
-  type: tuic
-  server: quick2.634570.xyz
-  port: 33556
-  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-  password: alvin9999.com
-  sni: quick2.634570.xyz
+- name: Unknown_hysteria_181
+  type: hysteria
+  server: 204.202.24.20
+  port: 35678
+  auth-str: dongtaiwang.com
+  up: 100 Mbps
+  down: 100 Mbps
+  sni: www.bing.com
+  skip-cert-verify: true
   alpn:
   - h3
-  disable-sni: false
-  reduce-rtt: false
-  udp-relay-mode: native
-  congestion-controller: bbr
-  skip-cert-verify: false
-  ip-version: ipv4
-  udp: true
-- name: Unknown_tuic_191
-  type: tuic
-  server: quick2.634570.xyz
-  port: 33556
-  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-  password: alvin9999.com
-  sni: quick2.634570.xyz
+  protocol: udp
+- name: Unknown_hysteria_191
+  type: hysteria
+  server: 204.202.24.20
+  port: 35678
+  auth-str: dongtaiwang.com
+  up: 100 Mbps
+  down: 100 Mbps
+  sni: www.bing.com
+  skip-cert-verify: true
   alpn:
   - h3
-  disable-sni: false
-  reduce-rtt: false
-  udp-relay-mode: native
-  congestion-controller: bbr
-  skip-cert-verify: false
-  ip-version: ipv4
-  udp: true
+  protocol: udp
 - name: Unknown_hysteria_201
   type: hysteria
-  server: 62.210.124.132
+  server: 62.210.70.191
   port: 24667
   auth-str: dongtaiwang.com
   sni: bing.com
@@ -415,12 +399,12 @@ proxy-groups:
   - Unknown_hysteria2_111
   - Unknown_hysteria_121
   - Unknown_hysteria_131
-  - Unknown_tuic_141
-  - Unknown_tuic_151
+  - Unknown_hysteria_141
+  - Unknown_hysteria_151
   - Unknown_hysteria_161
   - Unknown_hysteria_171
-  - Unknown_tuic_181
-  - Unknown_tuic_191
+  - Unknown_hysteria_181
+  - Unknown_hysteria_191
   - Unknown_hysteria_201
   - Unknown_hysteria2_211
   - Unknown_hy_0
@@ -451,12 +435,12 @@ proxy-groups:
   - Unknown_hysteria2_111
   - Unknown_hysteria_121
   - Unknown_hysteria_131
-  - Unknown_tuic_141
-  - Unknown_tuic_151
+  - Unknown_hysteria_141
+  - Unknown_hysteria_151
   - Unknown_hysteria_161
   - Unknown_hysteria_171
-  - Unknown_tuic_181
-  - Unknown_tuic_191
+  - Unknown_hysteria_181
+  - Unknown_hysteria_191
   - Unknown_hysteria_201
   - Unknown_hysteria2_211
   - Unknown_hy_0

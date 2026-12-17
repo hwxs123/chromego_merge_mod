@@ -305,7 +305,7 @@ proxies:
   - h3
 - name: Unknown_hy_1
   type: hysteria
-  server: 137.175.82.41
+  server: 137.175.82.42
   port: 25671
   ports: 25671
   auth_str: dongtaiwang.com
@@ -319,7 +319,7 @@ proxies:
   - h3
 - name: Unknown_hy_2
   type: hysteria
-  server: 137.175.82.41
+  server: 137.175.82.43
   port: 25672
   ports: 25672
   auth_str: dongtaiwang.com
@@ -333,7 +333,7 @@ proxies:
   - h3
 - name: Unknown_hy_3
   type: hysteria
-  server: 137.175.82.41
+  server: 137.175.82.44
   port: 25673
   ports: 25673
   auth_str: dongtaiwang.com
@@ -361,7 +361,7 @@ proxies:
   - h3
 - name: Unknown_hy_5
   type: hysteria
-  server: 137.175.82.41
+  server: 137.175.82.42
   port: 25671
   ports: 25671
   auth_str: dongtaiwang.com
@@ -375,7 +375,7 @@ proxies:
   - h3
 - name: Unknown_hy_6
   type: hysteria
-  server: 137.175.82.41
+  server: 137.175.82.43
   port: 25672
   ports: 25672
   auth_str: dongtaiwang.com
@@ -389,7 +389,7 @@ proxies:
   - h3
 - name: Unknown_hy_7
   type: hysteria
-  server: 137.175.82.41
+  server: 137.175.82.44
   port: 25673
   ports: 25673
   auth_str: dongtaiwang.com
